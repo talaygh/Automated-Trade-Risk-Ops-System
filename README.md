@@ -2,8 +2,7 @@
 > An automated Python + MySQL trade operations system for ingesting trades, maintaining positions, monitoring risk limits, reconciling broker records, logging pipeline activity, and powering a Tableau dashboard.
 
 **Stack:** Python · MySQL · Pandas · SQLAlchemy · PyMySQL · yfinance · openpyxl · Tableau  
-**Data:** Synthetic institutional-style equity trade and broker records — 250,000 internal trades and 249,999 broker confirmations  
-**Dashboard:** Tableau packaged workbook in `dashboard/Automated_Trade_Risk_Ops_Dashboard.twbx`
+**Data:** Synthetic institutional-style equity trade and broker records — 250,000 internal trades and 249,999 broker confirmations 
 
 ---
 
